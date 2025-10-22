@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdul Basit | Professional Web & Admin Services Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    
+    <style>
+        /* --- PROFESSIONAL STYLE OVERHAUL --- */
+        :root {
+            scroll-behavior: smooth;
+        }
+        body {
+            /* Deep Charcoal Background - Highly Professional */
+            background-color: #121212; 
+            /* Subtle dark radial gradient for a premium desktop feel */
+            background-image: radial-gradient(at 0% 0%, #001f3f40 0%, transparent 50%),
+                              radial-gradient(at 100% 100%, #1e5cff20 0%, transparent 50%);
+            color: #ffffff; /* Crisp white text */
+            font-family: 'Inter', sans-serif; /* Modern, clean font */
+            overflow-x: hidden;
+        }
+        .section-padding {
+            /* Reduced padding for better screen fit */
+            padding-top: 6rem; 
+            padding-bottom: 6rem;
+        }
+        /* New Electric Blue Accent Color */
+        .accent-blue {
+            color: #007bff; /* Electric Blue for highlights */
+        }
+        .bg-accent-blue {
+            background-color: #007bff;
+        }
+        /* Enhanced Card styling for a high-end look */
+        .professional-card {
+            background-color: #1f1f1f; /* Slightly lighter charcoal for contrast */
+            border: 1px solid #333333;
+            transition: all 0.4s ease-in-out;
+        }
+        .professional-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0, 123, 255, 0.25); /* Electric Blue Shadow */
+            border-color: #007bff; 
+        }
+        /* Custom Typing effect cursor */
+        #dynamic-title::after {
+            content: '|';
+            display: inline;
+            animation: blink-caret .75s step-end infinite;
+        }
+        @keyframes blink-caret {
+            from, to { color: transparent; }
+            50% { color: #007bff; } /* Electric Blue */
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <header class="fixed top-0 left-0 right-0 bg-gray-950/90 backdrop-blur-sm shadow-xl z-50 border-b border-[#007bff40]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a href="#home" class="text-3xl font-extrabold text-white tracking-wide hover:text-[#007bff] transition">
+                Abdul<span class="accent-blue"> Basit</span>
+            </a>
+            
+            <nav class="hidden md:flex space-x-10 font-medium text-lg">
+                <a href="#home" class="text-gray-300 hover:text-[#007bff] transition hover:border-b-2 hover:border-[#007bff] pb-1">Home</a>
+                <a href="#about" class="text-gray-300 hover:text-[#007bff] transition hover:border-b-2 hover:border-[#007bff] pb-1">About Me</a>
+                <a href="#services" class="text-gray-300 hover:text-[#007bff] transition hover:border-b-2 hover:border-[#007bff] pb-1">Services</a>
+                <a href="#contact" class="text-gray-300 hover:text-[#007bff] transition hover:border-b-2 hover:border-[#007bff] pb-1">Contact</a>
+            </nav>
+
+            <button id="mobile-menu-button" class="md:hidden text-white hover:text-[#007bff] transition p-2 rounded-lg">
+                <i data-lucide="menu" class="w-7 h-7"></i>
+            </button>
+        </div>
+
+        <nav id="mobile-menu" class="hidden md:hidden bg-gray-900/95 py-4 border-t border-[#007bff20]">
+            <div class="flex flex-col space-y-3 px-4">
+                <a href="#home" class="text-white hover:bg-gray-800 p-3 rounded-lg transition" onclick="toggleMenu()">Home</a>
+                <a href="#about" class="text-white hover:bg-gray-800 p-3 rounded-lg transition" onclick="toggleMenu()">About Me</a>
+                <a href="#services" class="text-white hover:bg-gray-800 p-3 rounded-lg transition" onclick="toggleMenu()">Services</a>
+                <a href="#contact" class="text-white hover:bg-gray-800 p-3 rounded-lg transition" onclick="toggleMenu()">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="section-padding pt-32 min-h-screen flex items-center bg-transparent">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                
+                <img src="https://placehold.co/150x150/1f1f1f/007bff?text=AB" alt="Profile Avatar" 
+                     class="w-36 h-36 rounded-full mx-auto mb-8 object-cover border-4 border-[#007bff] shadow-2xl shadow-[#007bff40] transition transform hover:scale-105">
+
+                <p class="accent-blue text-xl font-light mb-2 tracking-widest uppercase">Hello World, I'm</p>
+                <h1 class="text-6xl md:text-8xl font-extrabold text-white mb-4 leading-tight tracking-tighter">
+                    Abdul Basit
+                </h1>
+                
+                <p class="text-2xl md:text-4xl font-medium text-gray-300 mb-8 h-12">
+                    FSc Student & <span id="dynamic-title" class="accent-blue font-bold"></span>
+                </p>
+
+                <p class="max-w-5xl mx-auto text-gray-400 mb-10 text-lg leading-relaxed">
+                    I am a highly motivated <span class="text-white font-semibold italic">Front-End Developer</span> and a certified <span class="text-white font-semibold italic">WordPress Expert</span>, dedicated to building pixel-perfect, secure, and responsive web solutions. I also provide high-efficiency <span class="text-white font-semibold italic">Administrative Support</span> using modern productivity tools.
+                </p>
+
+                <div class="flex justify-center space-x-6">
+                    <a href="#contact" class="bg-accent-blue hover:bg-blue-600 text-white font-bold py-3 px-10 rounded-full text-lg shadow-xl shadow-[#007bff40] transition transform hover:scale-105">
+                        Start a Project
+                    </a>
+                    <a href="#about" class="bg-gray-700 hover:bg-gray-600 text-white font-bold py-3 px-10 rounded-full text-lg shadow-xl transition transform hover:scale-105">
+                        View My Profile
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section-padding bg-[#1f1f1f] border-t border-[#333333]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-extrabold text-center text-white mb-4">The Professional Journey</h2>
+                <p class="text-xl text-center text-gray-400 mb-16 max-w-4xl mx-auto">
+                    Merging technical mastery with core business competencies.
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-16 items-center">
+                    <div>
+                        <p class="text-gray-300 mb-6 leading-loose text-lg border-l-4 border-[#007bff] pl-4">
+                            I'm <span class="text-white font-bold">Abdul Basit</span>, a disciplined student and a driven developer. My passion lies in creating robust digital experiences, from sleek client portfolios to complex e-commerce infrastructures on <span class="text-white font-bold">WordPress</span>. I guarantee attention to detail and professional integrity in every task.
+                        </p>
+                        <p class="text-gray-300 mb-8 leading-loose text-lg">
+                            My dual focus on web development and <span class="text-white font-bold">top-tier administrative support</span> (typing, document management, data handling) makes me a versatile asset ready to tackle both technical and operational challenges for any business.
+                        </p>
+                        
+                        <div class="bg-gray-800 p-6 rounded-xl border border-[#007bff] space-y-3">
+                            <h4 class="text-xl font-bold accent-blue">Core Competencies:</h4>
+                            <ul class="space-y-2 text-gray-300 text-lg">
+                                <li class="flex items-center space-x-3"><i data-lucide="check-circle" class="w-6 h-6 accent-blue"></i><span>High-Performance WordPress Development</span></li>
+                                <li class="flex items-center space-x-3"><i data-lucide="check-circle" class="w-6 h-6 accent-blue"></i><span>Clean, Responsive Front-End Coding</span></li>
+                                <li class="flex items-center space-x-3"><i data-lucide="check-circle" class="w-6 h-6 accent-blue"></i><span>Data Entry & MS Office Suite Proficiency</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="professional-card p-8 rounded-2xl shadow-2xl border border-gray-700">
+                        <h3 class="text-3xl font-bold text-white mb-6 border-b border-gray-700 pb-3">Technical & Productivity Stack</h3>
+                        <div class="flex flex-wrap gap-4">
+                            <span class="skill-badge-pro bg-blue-900/50 text-blue-300 border-blue-700">HTML5 & CSS3</span>
+                            <span class="skill-badge-pro bg-blue-900/50 text-blue-300 border-blue-700">JavaScript (ES6+)</span>
+                            <span class="skill-badge-pro bg-blue-900/50 text-blue-300 border-blue-700">Tailwind CSS</span>
+                            <span class="skill-badge-pro bg-blue-900/50 text-blue-300 border-blue-700">Responsive Design</span>
+                            
+                            <span class="skill-badge-pro bg-amber-900/50 text-amber-300 border-amber-700">WordPress Expert</span>
+                            <span class="skill-badge-pro bg-amber-900/50 text-amber-300 border-amber-700">WooCommerce E-commerce</span>
+                            
+                            <span class="skill-badge-pro bg-gray-600/50 text-gray-300 border-gray-500">Mastery of MS Office Suite</span>
+                            <span class="skill-badge-pro bg-gray-600/50 text-gray-300 border-gray-500">Excellent Typing Speed (Data Entry)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="section-padding bg-[#121212] border-t border-[#333333]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-extrabold text-center text-white mb-4">Core Service Offerings</h2>
+                <p class="text-xl text-center text-gray-400 mb-16 max-w-4xl mx-auto">
+                    Expertise across modern web architecture and essential business operations.
+                </p>
+
+                <div class="grid md:grid-cols-4 gap-8">
+                    
+                    <div class="professional-card p-8 rounded-2xl shadow-xl border border-gray-700">
+                        <i data-lucide="layout" class="w-10 h-10 accent-blue mb-4 p-3 rounded-xl bg-blue-900/30"></i>
+                        <h3 class="text-2xl font-bold text-white mb-3">Custom Front-End</h3>
+                        <p class="text-gray-400 text-md">Developing cutting-edge, pixel-perfect, and fully responsive user interfaces using modern HTML, CSS, and JS practices.</p>
+                    </div>
+
+                    <div class="professional-card p-8 rounded-2xl shadow-xl border border-gray-700">
+                        <i data-lucide="globe" class="w-10 h-10 text-amber-400 mb-4 p-3 rounded-xl bg-amber-900/30"></i>
+                        <h3 class="text-2xl font-bold text-white mb-3">Managed WordPress</h3>
+                        <p class="text-gray-400 text-md">From custom theme creation to performance optimization, I deliver scalable, secure, and easy-to-manage WordPress solutions.</p>
+                    </div>
+                    
+                    <div class="professional-card p-8 rounded-2xl shadow-xl border border-gray-700">
+                        <i data-lucide="briefcase" class="w-10 h-10 text-teal-400 mb-4 p-3 rounded-xl bg-teal-900/30"></i>
+                        <h3 class="text-2xl font-bold text-white mb-3">Administrative Support</h3>
+                        <p class="text-gray-400 text-md">Specialized in high-accuracy data entry, document creation, and professional data management via the MS Office Suite.</p>
+                    </div>
+
+                    <div class="professional-card p-8 rounded-2xl shadow-xl border border-gray-700">
+                        <i data-lucide="shopping-bag" class="w-10 h-10 text-green-400 mb-4 p-3 rounded-xl bg-green-900/30"></i>
+                        <h3 class="text-2xl font-bold text-white mb-3">E-commerce Solutions</h3>
+                        <p class="text-gray-400 text-md">Building robust and conversion-focused online stores, primarily using WooCommerce, designed for growth and reliability.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section-padding bg-[#1f1f1f] border-t border-[#333333]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-extrabold text-center text-white mb-4">Let's Discuss Your Project</h2>
+                <p class="text-xl text-center text-gray-400 mb-16 max-w-4xl mx-auto">
+                    Ready to elevate your digital presence or streamline your operations?
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-16">
+                    
+                    <div class="professional-card p-10 rounded-2xl shadow-xl border border-[#007bff]">
+                        <h3 class="text-3xl font-bold text-white mb-6">Direct Inquiry</h3>
+                        <form id="contact-form" class="space-y-6">
+                            <div>
+                                <label for="name" class="block text-gray-300 font-medium mb-2">Full Name</label>
+                                <input type="text" id="name" name="name" required class="w-full p-4 rounded-lg bg-gray-900 border border-gray-700 text-white focus:ring-[#007bff] focus:border-[#007bff] transition">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-gray-300 font-medium mb-2">Email Address</label>
+                                <input type="email" id="email-input" name="email" required class="w-full p-4 rounded-lg bg-gray-900 border border-gray-700 text-white focus:ring-[#007bff] focus:border-[#007bff] transition">
+                            </div>
+                            <div>
+                                <label for="message" class="block text-gray-300 font-medium mb-2">Message Details</label>
+                                <textarea id="message" name="message" rows="5" required class="w-full p-4 rounded-lg bg-gray-900 border border-gray-700 text-white focus:ring-[#007bff] focus:border-[#007bff] transition"></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-accent-blue hover:bg-blue-600 text-white font-bold py-4 px-4 rounded-xl text-lg transition duration-300 transform hover:scale-[1.01] shadow-lg shadow-[#007bff40]">
+                                Send Professional Message
+                            </button>
+                            <div id="form-message" class="mt-4 text-center text-base font-medium hidden"></div>
+                        </form>
+                    </div>
+
+                    <div class="professional-card p-10 rounded-2xl shadow-xl border border-gray-700 space-y-8">
+                        <h3 class="text-3xl font-bold text-white mb-6 border-b border-gray-700 pb-4">Contact Details</h3>
+                        
+                        <div class="flex items-start space-x-5">
+                            <i data-lucide="mail" class="w-8 h-8 accent-blue mt-1 flex-shrink-0"></i>
+                            <div>
+                                <p class="text-gray-400 font-semibold text-lg">Email</p>
+                                <a href="mailto:abdulbasitwebs1@gmail.com" class="text-white text-xl hover:text-[#007bff] transition">abdulbasitwebs1@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-5">
+                            <i data-lucide="phone" class="w-8 h-8 accent-blue mt-1 flex-shrink-0"></i>
+                            <div>
+                                <p class="text-gray-400 font-semibold text-lg">Phone</p>
+                            <p class="text-white text-xl">03415020046</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-5">
+                            <i data-lucide="map-pin" class="w-8 h-8 accent-blue mt-1 flex-shrink-0"></i>
+                            <div>
+                                <p class="text-gray-400 font-semibold text-lg">Location</p>
+                                <p class="text-white text-xl leading-relaxed">
+                                    Village Haji Qamar, Tehsil Oghi <br>
+                                    District Mansehra, KPK, Pakistan
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-950 border-t border-[#333333] py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-gray-500 text-base">
+                &copy; <span id="current-year"></span> Abdul Basit. All Rights Reserved. | Designed for High Professionalism.
+            </p>
+            <div class="flex justify-center space-x-6 mt-6">
+                <a href="#" class="text-gray-400 hover:text-[#007bff] transition transform hover:scale-110"><i data-lucide="github" class="w-7 h-7"></i></a>
+                <a href="#" class="text-gray-400 hover:text-[#007bff] transition transform hover:scale-110"><i data-lucide="linkedin" class="w-7 h-7"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // 1. Mobile Menu Toggle
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+        document.getElementById('mobile-menu-button').addEventListener('click', toggleMenu);
+
+        // 2. Typing Animation Effect
+        const titles = [
+            "Front-End Web Developer", 
+            "WordPress Expert", 
+            "Web UI/UX Designer", 
+            "Responsive Builder", 
+            "MS Office Master", 
+            "Data Entry Specialist"
+        ];
+        let titleIndex = 0;
+        let charIndex = 0;
+        const speed = 75; // Typing speed in ms
+        const deleteSpeed = 50;
+        const delay = 1500; // Delay before starting next title
+        const dynamicTitleElement = document.getElementById('dynamic-title');
+
+        function typeTitle() {
+            const currentTitle = titles[titleIndex % titles.length];
+            if (charIndex < currentTitle.length) {
+                dynamicTitleElement.textContent += currentTitle.charAt(charIndex);
+                charIndex++;
+                setTimeout(typeTitle, speed);
+            } else {
+                setTimeout(deleteTitle, delay);
+            }
+        }
+
+        function deleteTitle() {
+            const currentTitle = titles[titleIndex % titles.length];
+            if (charIndex > 0) {
+                dynamicTitleElement.textContent = currentTitle.substring(0, charIndex - 1);
+                charIndex--;
+                setTimeout(deleteTitle, deleteSpeed);
+            } else {
+                titleIndex++;
+                setTimeout(typeTitle, speed * 2); 
+            }
+        }
+
+        // Start the typing animation when the page loads
+        window.onload = function() {
+            typeTitle();
+        };
+
+
+        // 3. Form submission handler (simulated)
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const formMessage = document.getElementById('form-message');
+            
+            // Show success message
+            formMessage.classList.remove('hidden', 'text-red-400');
+            formMessage.classList.add('text-green-400');
+            formMessage.textContent = 'Thank you! Your professional inquiry has been received (Simulated). I will respond within 24 hours.';
+
+            // Clear the form fields after a short delay
+            setTimeout(() => {
+                document.getElementById('contact-form').reset();
+                formMessage.classList.add('hidden');
+            }, 5000); // Hide message after 5 seconds
+        });
+
+        // 4. Set current year in the footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // 5. Add skill badge styling (Professional Look)
+        document.querySelectorAll('.skill-badge-pro').forEach(badge => {
+            badge.classList.add('text-sm', 'font-medium', 'px-4', 'py-1.5', 'rounded-full', 'shadow-md', 'border');
+        });
+    </script>
+</body>
+</html>
